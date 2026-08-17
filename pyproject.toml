@@ -1,0 +1,15 @@
+[project]
+name = "image-classifier-dogs-cats"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "matplotlib>=3.9",
+  "numpy>=2,<2.3",
+  "pillow>=11",
+  "pytest>=8.3",
+  "tensorflow>=2.20,<2.21",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
